@@ -1,0 +1,13 @@
+SesionID,Fecha,Jornada,HoraInicio,Tipo
+S-001,2026-11-03,Mañana,7:00,Presencial
+S-002,2026-11-04,Mañana,7:00,Presencial
+S-003,2026-11-05,Mañana,7:00,Virtual
+S-004,2026-11-06,Mañana,7:00,Presencial
+S-005,2026-11-09,Mañana,7:00,Presencial
+S-006,2026-11-10,Mañana,7:00,Virtual
+S-007,2026-11-11,Mañana,7:00,Presencial
+S-008,2026-11-12,Mañana,7:00,Presencial
+S-009,2026-11-13,Mañana,7:00,Virtual
+S-010,2026-11-16,Mañana,7:00,Presencial
+S-011,2026-11-17,Mañana,7:00,Presencial
+S-012,2026-11-18,Mañana,7:00,Virtual
