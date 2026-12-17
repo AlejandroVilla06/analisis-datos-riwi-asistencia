@@ -8,7 +8,7 @@ Proyecto *Riwi Asistencia* (Semanas 1 y 2). Célula Odin, clan Tesla. Todos los 
 |-------|--------|
 | Semana 1: base de datos en Google Sheets | https://docs.google.com/spreadsheets/d/1LIjx48bV589vD06kZIFpbeC8FMGCDRiSgPhMlRBurI4/edit |
 | Semana 2: dashboard en Looker Studio | https://datastudio.google.com/reporting/e8a7652f-e5bc-491f-b3c6-5d6051823a93 |
-| Formulario de captura de registros | (pendiente de agregar el enlace) |
+| Formulario de captura de registros | https://docs.google.com/forms/d/e/1FAIpQLSeOrAiccCRpX1TV3lzoJ2OZAzdXsBCnp4nt1jpKYKw0tTMuig/viewform |
 
 ## Semana 1: base de datos en Google Sheets
 
